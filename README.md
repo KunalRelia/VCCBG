@@ -3,26 +3,26 @@
 This repository contains the **Lean** formalization of results from the paper on the computational complexity of the **Vertex Cover Problem on Cubic Bridgeless Graphs (VCCBG)**. 
 
 Specifically, this repository formalizes:
-1. the proof of NP-completeness of VCCBG (Theorem 1, Part I)
-2. an unconditional deterministic polynomial-time exact algorithm for VCCBG (Theorem 2, Part II).
-3. the alternative proof of NP-completeness of VCCBG (Theorem 1, Section B)
-4. the proof of correctness of an alternative unconditional deterministic polynomial-time exact algorithm for VCCBG (Theorem 13, Section C). 
+* Part I: the proof of NP-completeness of VCCBG (Theorem 1, Part I of paper)
+* Part II: an unconditional deterministic polynomial-time exact algorithm for VCCBG (Theorem 2, Part II of paper)
+* Part III: the alternative proof of NP-completeness of VCCBG (Theorem 1, Section B of paper)
+* Part IV: the proof of correctness of an alternative unconditional deterministic polynomial-time exact algorithm for VCCBG (Theorem 13, Section C of paper) 
 
 ---
 
 ## Overview of the Formalization
 
-### Theorem 1, Part I (VCCBG is NP-complete)
+### Part I : VCCBG is NP-complete
 
-**Theorem 1** is proven by a polynomial time reduction from a known NP-hard problem, namely the vertex cover problem on cubic graphs.
+**Theorem 1** in Part I of the paper is proven by a polynomial time reduction from a known NP-hard problem, namely the vertex cover problem on cubic graphs.
 
 We axiomatize the previously published results (e.g., the vertex cover problem is in NP). For a summary, please see [VCCBGMain.lean](https://github.com/KunalRelia/VCCBG/blob/main/VCCBGMain.lean). 
 
 ---
 
-### Theorem 2, Part II (VCCBG is in P)
+### Part II : VCCBG is in P
 
-**Theorem 2** is proven via the conjunction of two main theorems: **Theorem 8** (proof of correctness of Algorithm 1) and **Theorem 9** (Algorithm 1 runs in O(m^5) time). Specifically, **Theorem 8** is proven via the conjunction of two main lemmas:
+**Theorem 2** in Part II of the paper is proven via the conjunction of two main theorems: **Theorem 8** (proof of correctness of Algorithm 1) and **Theorem 9** (Algorithm 1 runs in O(m^5) time). Specifically, **Theorem 8** is proven via the conjunction of two main lemmas:
 1. **Lemma 6 (Soundness):** *"If Algorithm 1 returns Yes, then the given instance of VC–CBG is a Yes instance."*
 2. **Lemma 5 (Completeness):** *"If the given instance of VC–CBG is a Yes instance, then Algorithm 1 returns Yes."*
 
@@ -39,9 +39,9 @@ The formalization strictly mirrors the structure of the paper, covering:
 
 ---
 
-### Theorem 1, Section B (VCCBG is NP-complete)
+### Part III : Alternative Proof for VCCBG is NP-complete
 
-**Theorem 1** is proven by proof by reduction:
+**Theorem 1** in Section B of the paper is proven by proof by reduction:
 1. vertex cover problem on 2-vertex-connected cubic planar graphs is NP-complete [Mohar, 2001].
 2. every 2-vertex-connected graph is bridgeless [Whitney, 1932].
     - vertex cover problem on bridgeless cubic planar graphs is NP-complete.
@@ -51,9 +51,9 @@ We axiomatize the previously published results (e.g., Mohar's result). For a sum
 
 --- 
 
-### Theorem 13, Section C (Proof of Correctness of the Alternative Algorithm)
+### Part IV : Proof of Correctness of the Alternative Algorithm
 
-**Theorem 13** is proven via the conjunction of two main lemmas:
+**Theorem 13** in Section C of the paper is proven via the conjunction of two main lemmas:
 1. **Lemma 10 (Soundness):** *"If Algorithm A returns Yes, then the given instance of VC–CBG is a Yes instance."*
 2. **Lemma 9 (Completeness):** *"If the given instance of VC–CBG is a Yes instance, then Algorithm A returns Yes."*
 
